@@ -1,4 +1,9 @@
-# Shifting Scales: issues
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/logo/shifting-scales-one-line-transparent-on-dark-grey.png">
+    <img alt="Shifting Scales" src=".github/logo/shifting-scales-one-line-transparent-on-light-grey.png" width="480">
+  </picture>
+</p>
 
 Public report for [Shifting Scales](https://shiftingscales.net): bug reports, feedback and requests.
 
